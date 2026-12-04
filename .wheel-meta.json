@@ -1,0 +1,22 @@
+{
+  "wheel_id": 1070,
+  "structure": "umbrella",
+  "slug": "homeloanbrokernorthbrisbane-118",
+  "project": "mortgage-brokers-north-brisbane-pros-and-cons-0a0529ef9e36e4701",
+  "parent_t1_ref": "homeloanbrokernorthbrisbane-157",
+  "node_role": "feeder",
+  "money_target": "homeloanbrokernorthbrisbane.com.au",
+  "primary_kw": "mortgage brokers north brisbane pros and cons",
+  "intended_url": "https://aumedia.neocities.org/mortgage-brokers-north-brisbane-pros-and-cons-0a0529ef9e36e4701/",
+  "tier": "T2",
+  "writeback_nonce": "76b47dd17681dd0b",
+  "links": [
+    {
+      "target_url": "https://sitesau.github.io/homeloanbrokernorthbrisbane-157/",
+      "anchor": "the full guide",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "generic"
+    }
+  ]
+}
